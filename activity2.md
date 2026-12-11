@@ -12,4 +12,4 @@ manage project files using Git.
 5. Prepared the repository for project activities.
 
 ## Repository URL
-Paste your GitHub repository URL here.
+https://github.com/Niwisha2210/food-ordering-devops-URK24CS1052.git
