@@ -1,0 +1,43 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="S7a1jHE_Zn1I0preSZY2">
+    <mxGraphModel dx="1310" dy="1136" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="BsNxl6y0UN5H7-ecLMrz-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&#xa;&lt;strong&gt;Customer / Mobile App&lt;/strong&gt;&#xa;&#xa;" vertex="1">
+          <mxGeometry height="58" width="252" x="98" y="-109" as="geometry" />
+        </mxCell>
+        <mxCell id="BsNxl6y0UN5H7-ecLMrz-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&#xa;&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;strong&gt;API Gateway&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;Single entry point&lt;/span&gt;&lt;/p&gt;&#xa;&#xa;" vertex="1">
+          <mxGeometry height="60" width="382" x="29" y="4" as="geometry" />
+        </mxCell>
+        <mxCell id="BsNxl6y0UN5H7-ecLMrz-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="" vertex="1">
+          <mxGeometry height="399" width="791" x="-188" y="117" as="geometry" />
+        </mxCell>
+        <mxCell id="BsNxl6y0UN5H7-ecLMrz-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&#xa;&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;strong&gt;User Service&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;Accounts&lt;/span&gt;&lt;/p&gt;&#xa;&#xa;" vertex="1">
+          <mxGeometry height="60" width="216" x="-79" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="BsNxl6y0UN5H7-ecLMrz-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&#xa;&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;strong&gt;Restaurant Service&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;Restaurants&lt;/span&gt;&lt;/p&gt;&#xa;&#xa;" vertex="1">
+          <mxGeometry height="60" width="211" x="271" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="BsNxl6y0UN5H7-ecLMrz-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&#xa;&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;strong&gt;Menu Service&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;Food items&lt;/span&gt;&lt;/p&gt;&#xa;&#xa;" vertex="1">
+          <mxGeometry height="60" width="216" x="-79" y="244" as="geometry" />
+        </mxCell>
+        <mxCell id="BsNxl6y0UN5H7-ecLMrz-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&#xa;&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;strong&gt;Cart Service&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;Cart&lt;/span&gt;&lt;/p&gt;&#xa;&#xa;" vertex="1">
+          <mxGeometry height="60" width="216" x="271" y="244" as="geometry" />
+        </mxCell>
+        <mxCell id="BsNxl6y0UN5H7-ecLMrz-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&#xa;&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;strong&gt;Order Service&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;Orders&lt;/span&gt;&lt;/p&gt;&#xa;&#xa;" vertex="1">
+          <mxGeometry height="60" width="220" x="-83" y="332" as="geometry" />
+        </mxCell>
+        <mxCell id="BsNxl6y0UN5H7-ecLMrz-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&#xa;&lt;div&gt;&lt;div&gt;&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;strong&gt;Payment Service&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;Payments&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;p&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&#xa;&#xa;" vertex="1">
+          <mxGeometry height="63" width="220" x="271" y="329" as="geometry" />
+        </mxCell>
+        <mxCell id="BsNxl6y0UN5H7-ecLMrz-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&#xa;&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;strong&gt;Delivery Service&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;Delivery&lt;/span&gt;&lt;/p&gt;&#xa;&#xa;" vertex="1">
+          <mxGeometry height="60" width="216" x="-79" y="422" as="geometry" />
+        </mxCell>
+        <mxCell id="BsNxl6y0UN5H7-ecLMrz-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&#xa;&lt;p&gt;&lt;span&gt;&lt;span&gt;&lt;strong&gt;Notification Service&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span&gt;Alerts&lt;/span&gt;&lt;/p&gt;&#xa;&#xa;" vertex="1">
+          <mxGeometry height="60" width="224" x="271" y="422" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
